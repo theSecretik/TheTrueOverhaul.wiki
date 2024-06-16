@@ -14,12 +14,18 @@ Favorite this item to disable natural eaters migration
 ![PWC](https://github.com/I2000j/TheTrueOverhaul/assets/104659869/b8dd7120-1e39-4d23-a12b-ba151c91c89d)
 
 ### A set of mechanical souls
+Strong forces merged together
+
 ![MEHSouls](https://github.com/I2000j/TheTrueOverhaul/assets/104659869/3168c584-465e-400c-948f-9a43c5abcbf6)
 
 ### Soul Of Balance
+Light and Darkness are now in balance
+
 ![SoulOfBalance](https://github.com/I2000j/TheTrueOverhaul/assets/104659869/69c5c640-d4d8-42f6-9e11-b08dc12b90c2)
 
 ### Universe Fragment
+Contains fragments of all pillars
+
 ![UniverseFragment](https://github.com/I2000j/TheTrueOverhaul/assets/104659869/e2b931a6-48e1-41fa-95e9-6d15c9655ee0)
 
 ### Table for Reconstruction
