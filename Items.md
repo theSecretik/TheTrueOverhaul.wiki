@@ -17,3 +17,12 @@ On this page you can view all the available items
 
 ### Universe Fragment
 ![UniverseFragment](https://github.com/I2000j/TheTrueOverhaul/assets/104659869/e2b931a6-48e1-41fa-95e9-6d15c9655ee0)
+
+### Table for Reconstruction
+![RTable](https://github.com/I2000j/TheTrueOverhaul/assets/104659869/a450c08f-6bf3-4b4a-a416-7cbf97280d23)
+
+### Bloody Spores
+![BloodedSpore](https://github.com/I2000j/TheTrueOverhaul/assets/104659869/268ba7d9-c86f-468d-b8ae-70193459d717)
+
+### Infected Spores
+![InfectedSpore](https://github.com/I2000j/TheTrueOverhaul/assets/104659869/fcb5e6f4-a227-44d4-a283-14c423e39316)
