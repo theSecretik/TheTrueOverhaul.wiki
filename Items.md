@@ -17,4 +17,3 @@ On this page you can view all the available items
 
 ### Universe Fragment
 ![UniverseFragment](https://github.com/I2000j/TheTrueOverhaul/assets/104659869/e2b931a6-48e1-41fa-95e9-6d15c9655ee0)
-l/assets/104659869/eeff8c79-d844-4eb9-8796-b004ddcff22c)
