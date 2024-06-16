@@ -42,3 +42,5 @@ Forces the monsters to relocate
 Forces the eaters to relocate
 
 ![InfectedSpore](https://github.com/I2000j/TheTrueOverhaul/assets/104659869/fcb5e6f4-a227-44d4-a283-14c423e39316)
+
+## Buyable:
